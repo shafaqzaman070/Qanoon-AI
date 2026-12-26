@@ -1,0 +1,21 @@
+{
+  "device": "cpu",
+  "pilot_mode": false,
+  "indexed_laws": 970,
+  "indexed_sections": 41927,
+  "indexed_chunks": 56176,
+  "methods": [
+    "bm25_raw",
+    "bm25_normalized",
+    "bm25_expanded",
+    "qanoon_sparse_section_rrf"
+  ],
+  "dense_model": null,
+  "reranker": null,
+  "corpus_revision": "904ff6005b069164c3560acc5de7043f913f35ec",
+  "evaluation": "candidate-law proxy; not expert legal relevance",
+  "query_concepts": 50,
+  "query_variants": 200,
+  "evaluated_variants": 160,
+  "proposed_method": "qanoon_sparse_section_rrf"
+}

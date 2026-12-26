@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Qanoon AI</title><style>@@CSS@@</style></head>
+<body><div class="shell">
+<aside class="side">
+<div class="brand"><div class="brandmark" aria-hidden="true">⚖</div><div><strong data-i="brand">Qanoon AI</strong><small data-i="tag">Pakistani legal information</small></div></div>
+<nav class="nav" id="nav" aria-label="Main navigation">
+<button class="active" data-page="search" aria-current="page"><span aria-hidden="true">⌕</span><b data-i="search">Legal search</b></button>
+<button data-page="library"><span aria-hidden="true">▤</span><b data-i="library">Law library</b></button>
+<button data-page="research"><span aria-hidden="true">▥</span><b data-i="research">Research</b></button>
+<button data-page="about"><span aria-hidden="true">ⓘ</span><b data-i="about">About</b></button>
+</nav><div class="sidefoot"><b data-i="course">Information Retrieval · Semester project</b><span data-i="sideNote">Research dataset, not personal legal advice.</span></div>
+</aside><main class="main">
+<header class="top"><small id="pageLabel">Legal search</small><div class="langbox"><label for="language" data-i="language">Language</label><select id="language" aria-label="Language"><option value="en">English</option><option value="ur">اردو</option><option value="roman">Roman Urdu</option></select><div class="status loading" id="status" role="status"><span class="dot"></span><span id="statusText">Opening local dataset…</span></div></div></header>
+<section class="panel active" id="search">
+<div class="hero"><div class="kicker language-indicator" id="activeLang">English</div><h1 data-i="hero">Find the law. Understand it in your words.</h1><p data-i="heroDesc">Search Pakistani legal documents and read source-linked explanations in your chosen language.</p></div>
+<div class="searchbox"><form id="queryForm"><div class="searchrow"><input id="query" dir="auto" data-placeholder="placeholder" data-label="question" aria-label="Legal question" placeholder="Enter your legal question…" maxlength="400" autocomplete="off" required><button class="primary" id="searchBtn" disabled data-i="searchButton">Search laws</button></div>
+<div class="quick" id="quick"></div>
+<div class="controls"><label><span data-i="retrieval">Retrieval method</span><select id="method"><option value="qanoon_sparse_section_rrf" data-i="fusion">Qanoon AI · combined search</option><option value="bm25_raw" data-i="raw">BM25 · basic</option><option value="bm25_normalized" data-i="norm">BM25 · spelling correction</option><option value="bm25_expanded" data-i="expand">BM25 · legal expansion</option></select></label><label><span data-i="group">Group by</span><select id="group"><option value="section" data-i="section">Legal section</option><option value="law" data-i="law">Distinct law</option></select></label><label><span data-i="results">Results</span><select id="count"><option>5</option><option>10</option><option>20</option></select></label></div></form>
+<div id="loadingHint" class="hint" aria-live="polite">The embedded corpus is loading.</div></div>
+<div class="metrics"><div class="metric"><b id="statLaws">—</b><span data-i="instruments">Legal instruments</span></div><div class="metric"><b id="statArticles">—</b><span data-i="records">Source article records</span></div><div class="metric"><b id="statTopics">—</b><span data-i="topics">Offline answer topics</span></div></div>
+<div class="note" data-i="warning"></div><div id="results" aria-live="polite"><div class="empty" data-i="initial"></div></div></section>
+<section class="panel" id="library"><div class="pageintro"><h2 data-i="library"></h2><p data-i="libIntro"></p><p class="hint" data-i="lawTypes"></p></div><div class="librarygrid"><div class="listbox"><input id="lawFilter" class="filter" data-placeholder="filterLaw" data-label="filterLaw"><div class="fine" id="lawCount"></div><div id="lawList" class="lawlist"></div></div><div><div class="report"><h3 id="lawTitle" data-i="selectLaw"></h3><p id="lawInfo" class="fine"></p><input class="filter hide" id="sectionFilter" data-placeholder="filterSection" data-label="filterSection"><div id="lawSource"></div></div><div id="lawSections"></div><div id="lawPager" class="controls"></div></div></div></section>
+<section class="panel" id="research"><div class="pageintro"><h2 data-i="evaluation"></h2><p data-i="researchIntro"></p></div><div class="report"><h3 data-i="hit"></h3><p class="fine" data-i="hitNote"></p><div id="chart"></div></div><div class="report"><h3 data-i="styleEval"></h3><div id="styles"></div><p class="fine" data-i="styleNote"></p></div><div class="report"><h3 data-i="pipeline"></h3><ol class="steps"><li data-i="step1"></li><li data-i="step2"></li><li data-i="step3"></li><li data-i="step4"></li><li data-i="step5"></li></ol></div></section>
+<section class="panel" id="about"><div class="pageintro"><h2 data-i="about"></h2><p data-i="aboutIntro"></p></div><div class="report"><h3 data-i="offline"></h3><p data-i="offlineInfo"></p></div><div class="report"><h3 data-i="ai"></h3><p data-i="aiInfo"></p><p class="hint" id="backendInfo"></p></div><div class="report"><h3 data-i="provenance"></h3><p data-i="provenanceNote"></p><ul><li><a data-i="legalData" href="https://huggingface.co/datasets/endomorphosis/ipfs_pakistan_laws" target="_blank" rel="noopener noreferrer"></a></li><li><a data-i="romanData" href="https://www.kaggle.com/datasets/smat26/roman-urdu-dataset" target="_blank" rel="noopener noreferrer"></a></li><li><a data-i="pakCode" href="https://pakistancode.gov.pk/" target="_blank" rel="noopener noreferrer"></a></li></ul></div></section>
+</main></div>
+<script id="workerCode" type="text/plain">@@WORKER@@</script>
+<script id="data-meta" type="application/octet-stream">@@META@@</script><script id="data-bm" type="application/octet-stream">@@BM@@</script><script id="data-title" type="application/octet-stream">@@TITLE@@</script>
+<script>
+@@STRINGS@@
+@@TOPICS@@
+@@UI@@
+</script></body></html>

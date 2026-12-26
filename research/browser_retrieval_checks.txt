@@ -1,0 +1,23 @@
+READY {
+  laws: 970,
+  source_records: 41986,
+  indexed_sections: 41927,
+  chunks: 56176,
+  roman_rows: 20116,
+  spelling_forms: 230,
+  expansion_entries: 130
+} 21
+chori ki saza kya hai overlap 10/10 normalized true answer Theft top Pakistan Penal Code (PPC),1860 (Under Review)
+choree ki sza kia hy overlap 10/10 normalized true answer Theft top Pakistan Penal Code (PPC),1860 (Under Review)
+right to information qanoon overlap 10/10 normalized true answer Right to information top Companies Act, 2017
+online harassment ka qanoon overlap 10/10 normalized true answer Online harassment top Prevention of Electronic Crimes Act, 2016
+online fraud ki saza kya hai overlap 10/10 normalized true answer Electronic fraud top Prevention of Electronic Crimes Act, 2016
+talaq ka qanooni tareeqa kya hai overlap 10/10 normalized true answer Divorce process top Muslim Family Laws Ordinance, 1961
+education ka haq overlap 10/10 normalized true answer Right to education (ICT) top Transgender Persons (Protection and Rights) Act, 2018 (Act No_ XIII of 2018)
+contract agreement ka qanoon overlap 10/10 normalized true answer Valid contracts top Sale of Goods Act, 1930
+biryani kaise banate hain overlap 10/10 normalized true answer none top ICT (Tax on Services) Ordinance, 2001 (Same as on the official website of FBR dated 30-06-2025)
+Pakistan Penal Code section 302 overlap 10/10 normalized true answer Pakistan Penal Code Section 302 top Estacode
+mahol ki hifazat ka qanoon overlap 10/10 normalized true answer Environmental protection top Pakistan Environmental Protection Act, 1997
+government se information kaise hasil karen overlap 10/10 normalized true answer Right to information top Public Procurement Regulatory Authority Ordinance (PPRA), 2002
+total overlap 120 120
+LIBRARY 190 30

@@ -1,0 +1,48 @@
+{
+  "bm25_raw": {
+    "n": 116,
+    "total": 160,
+    "hit": 0.725,
+    "styles": {
+      "english": [
+        39,
+        40
+      ],
+      "roman_urdu": [
+        18,
+        40
+      ],
+      "informal_roman_urdu": [
+        22,
+        40
+      ],
+      "code_switched": [
+        37,
+        40
+      ]
+    }
+  },
+  "qanoon_sparse_section_rrf": {
+    "n": 146,
+    "total": 160,
+    "hit": 0.9125,
+    "styles": {
+      "english": [
+        38,
+        40
+      ],
+      "roman_urdu": [
+        35,
+        40
+      ],
+      "informal_roman_urdu": [
+        35,
+        40
+      ],
+      "code_switched": [
+        38,
+        40
+      ]
+    }
+  }
+}

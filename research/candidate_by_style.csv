@@ -1,0 +1,5 @@
+method,code_switched,english,informal_roman_urdu,roman_urdu
+bm25_raw,0.925,0.975,0.55,0.45
+bm25_normalized,0.925,0.975,0.425,0.45
+bm25_expanded,0.9,0.95,0.775,0.8
+qanoon_sparse_section_rrf,0.95,0.95,0.875,0.875

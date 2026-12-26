@@ -1,0 +1,15 @@
+group_id,style,query,expected_candidate,predicted_top_law
+Q011,roman_urdu,Pakistan mein company register karne ka qanoon kya hai?,"Companies Act, 2017","Corporate Restructuring Companies Act, 2016"
+Q011,informal_roman_urdu,Pakistan me company register krny ka kanoon kia hy?,"Companies Act, 2017","Corporate Restructuring Companies Act, 2016"
+Q019,roman_urdu,Kam umar ki shadi rokne ka purana federal qanoon?,"Child Marriage Restraint Act, 1929","Special Marriage Act, 1872"
+Q019,informal_roman_urdu,Kam umr ki shaadi rokny ka purana fedral kanun?,"Child Marriage Restraint Act, 1929","Special Marriage Act, 1872"
+Q027,informal_roman_urdu,Na baligh bchon k insaf ka kanun kia hy?,"Juvenile Justice System Act, 2018",Rules of Business
+Q031,english,Which historical law covers arbitration of disputes?,"Arbitration Act, 1940","Export Processing Zones Authority Ordinance, 1980"
+Q031,roman_urdu,Tanaaza hal karne ke liye arbitration ka purana qanoon?,"Arbitration Act, 1940","Trade Dispute Resolution Act, 2022"
+Q031,informal_roman_urdu,Tnaza hal krny k lye arbitration ka purana kanun?,"Arbitration Act, 1940","Trade Dispute Resolution Act, 2022"
+Q031,code_switched,Arbitration dispute resolution ka historical act?,"Arbitration Act, 1940","Trade Dispute Resolution Act, 2022"
+Q048,roman_urdu,Motor gariyon se related purana qanoon kya hai?,"Motor Vehicles Act, 1939",Rules of Business
+Q050,english,Which statute concerns sales tax?,"Sales Tax Act, 1990 (Same as on the official website of FBR dated 30-06-2026)",Estacode
+Q050,roman_urdu,Tijarat mein sales tax ka qanoon kya hai?,"Sales Tax Act, 1990 (Same as on the official website of FBR dated 30-06-2026)",Estacode
+Q050,informal_roman_urdu,Tjarat me sales tax ka kanun kia hy?,"Sales Tax Act, 1990 (Same as on the official website of FBR dated 30-06-2026)",Estacode
+Q050,code_switched,Sales tax ka act batao.,"Sales Tax Act, 1990 (Same as on the official website of FBR dated 30-06-2026)","Income Tax Ordinance, 2001 (Same as on the official website of FBR dated 31-06-2026)"

@@ -1,0 +1,92 @@
+QANOON AI 2.0 — FINAL SEMESTER PROJECT
+====================================
+Project focus: spelling-robust cross-language legal Information Retrieval
+Recommended research title:
+Qanoon AI: Section-Aware Multi-Field Hybrid Retrieval for Pakistani Legal
+Information in Non-Standard Roman Urdu
+
+RUN THE PROJECT
+1. Use the original Qanoon_AI_Dataset.zip already supplied. Do not create
+   or upload another copy if it is already attached to your Kaggle notebook.
+2. Import Qanoon_AI_Final_Semester.ipynb into a fresh Kaggle notebook.
+3. Attach the existing Qanoon AI dataset via Add Input. GPU T4/P100 and Internet ON
+   are recommended; CPU works for sparse retrieval and PDF/OCR.
+4. Run All. The full run builds indexes and downloads model weights if enabled.
+   Use PILOT_MODE=True and EVAL_FULL=False only for a quick smoke test.
+5. Demonstrate the four tabs: Legal Search, Corpus, Research Results, PDF Inspector.
+   If widgets do not render in Kaggle, use the USER_QUERY and explain() cells.
+6. Output files are created under /kaggle/working/qanoon_ai_v2.
+
+WHAT IS INNOVATIVE TO TEST?
+- Retain original legal query terms, normalize known Roman Urdu spelling
+  alternatives, append limited bilingual legal expansions, and use conservative
+  typo suggestions with an audit trail.
+- Retrieve text with BM25, titles with character n-gram similarity, and
+  optionally dense multilingual embeddings. Fuse by stable legal section ID
+  instead of allowing overlapping chunks to occupy multiple positions.
+- Provide source passages and retrieval traces; optional AI translation uses
+  a scope-aware heuristic gate and source ID checks. This is not a guarantee
+  of legal accuracy or current law.
+- Evaluate query robustness across language styles, including grouped analysis,
+  candidate-law proxy metrics, latency and paired group bootstrap intervals.
+  Do not assert these features are globally novel without a literature review.
+
+LIVE DEMO (5–7 MINUTES)
+1. Explain problem: legal documents are often complex English/scanned PDFs.
+2. Show the corpus statistics and the official-source PDF inspector/OCR.
+3. Search the same concept in English, standard Roman Urdu and informal
+   Roman Urdu: "What is the law concerning succession certificates?",
+   "Virasat ke liye succession certificate ka qanoon kya hai?",
+   "Wrasat k lye succession certificate ka kanun kia hy?"
+   Observe ranked legal documents and passages, not a pre-scripted result.
+4. Show source ID/channel ranks and the official record URL. If GPU generation
+   is enabled, show the Roman Urdu draft and explain its review warning.
+5. Enter "Pizza recipe kaise bnaun?" or "Punjab tenancy act kya hai?" and show
+   why the generation gate asks for clarification or indicates scope limits.
+6. Show actual evaluation plots, baseline comparison and failure examples.
+
+RESEARCH PACK: MEASURED CPU RUN (full federal corpus)
+- Actual indexed legal instruments: 970.
+- Source records: 41,986. Index preserves 41,927 distinct section/fallback
+  records after source duplicates and includes 56,176 overlapping chunks.
+- 200 authored query variants across 50 concepts; 160 held-out-demo variants
+  across 40 concepts were evaluated. Development groups were not included.
+- BM25 raw candidate Hit@10 = 0.7250. Proposed sparse section RRF = 0.9125.
+- BM25 raw candidate nDCG@10 = 0.4694. Proposed = 0.7280.
+- BM25 raw all-four-styles candidate hit rate = 0.4000. Proposed = 0.8500.
+- CPU evaluation was executed; neural portions are implemented but not tested
+  on a Kaggle GPU in this environment.
+- Query candidates are weak labels, NOT expert-certified section relevance.
+  Authors created the lexicon and the queries, so the test is exploratory,
+  not an independently sampled benchmark. These results cannot establish
+  legal correctness, independent statistical generalization, or AI translation accuracy.
+
+HOW TO TURN INTO A PROPER EVALUATED FINAL PROJECT
+- Ask a law-qualified reviewer or instructors to grade candidate sections.
+  Export annotation_pool.csv, add missing relevant sections, assign 0–3
+  relevance, reviewer and note, adjudicate disagreements, then save
+  reviewed data as qrels_reviewed.csv and attach as a private dataset.
+- Run the graded section-evaluation cell; report judgment coverage.
+- Recruit consenting participants to write independent Roman Urdu queries.
+  Do not include names, private case details or identifiers in logs.
+- Run the complete GPU comparisons, save screenshots and results.
+- Validate legal current versions and translations with legal/bilingual
+  reviewers; integrate provincial laws only with verified jurisdiction.
+- Present limitations honestly. Do not claim that the system replaces a lawyer.
+
+SUGGESTED FINAL REPORT STRUCTURE
+1. Abstract and problem statement
+2. Literature review and research gap (verify novelty)
+3. Data collection, OCR, metadata, deduplication and provenance
+4. Query normalization, lexicon and cross-language query representation
+5. BM25, character title retrieval, dense search, RRF and reranking
+6. System architecture and interface
+7. Evaluation protocol and ablation results, including weak-label limitations
+8. Expert relevance annotations, error analysis, scope guard and privacy
+9. Conclusion, deployment considerations and future work
+
+FILES
+Candidate CSVs, metrics, plots and summary are actual outputs of the local
+CPU experiment. The annotation pool has blank relevance labels on purpose.
+The original law and Kaggle language dataset are not duplicated here;
+reuse the companion dataset in your existing project.

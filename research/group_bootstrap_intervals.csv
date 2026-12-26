@@ -1,0 +1,7 @@
+method,metric,groups,paired_mean_delta,bootstrap_ci_low,bootstrap_ci_high
+bm25_normalized,hit_at_10,40,-0.03125,-0.0625,0.0
+bm25_normalized,candidate_ndcg_at_10,40,-0.010007016052689938,-0.02325991886285126,0.004690265877813306
+bm25_expanded,hit_at_10,40,0.13125,0.03125,0.22515624999999986
+bm25_expanded,candidate_ndcg_at_10,40,0.11029286265414917,0.05657170482942463,0.1610772668782596
+qanoon_sparse_section_rrf,hit_at_10,40,0.1875,0.08125,0.28125
+qanoon_sparse_section_rrf,candidate_ndcg_at_10,40,0.2585210844234654,0.18176781299747738,0.3226010847009142
