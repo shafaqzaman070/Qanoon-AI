@@ -4,6 +4,7 @@ Information Retrieval final-semester project. Search Pakistani legislation and g
 
 ## Start on Windows (recommended)
 
+<<<<<<< HEAD
 1. Extract the entire ZIP. Keep the dataset ZIP inside the data folder.
 2. Install Python 3.11 or 3.12 from https://www.python.org/downloads/ if Python is not installed.
 3. Create your own API key(s): Gemini at https://aistudio.google.com/app/apikey ; Grok at https://console.x.ai/ . Either or both providers can be configured. Check the account's model access, available quota and billing; API calls can cost money.
@@ -68,3 +69,7 @@ See TEST_RESULTS.md. Windows execution and real cloud model inference have not b
 
 API documentation: https://aistudio.google.com/docs/text-generation ; https://docs.grok.com/developers/model-capabilities/text/generate-text .
 Qanoon AI
+=======
+To share, send the single HTML file. To change the project, use the complete ZIP. Advanced developer tests: run py source/extract_data.py; node source/test_multilingual.cjs; node source/ui_test.cjs; node source/test_worker.cjs; node source/benchmark.cjs. To rebuild after changing the frontend, extract payloads first and run py source/build.py. Browser functional smoke uses a simulated DOM; actual visual browser/Windows testing unavailable in this environment.
+Qanoon AI
+>>>>>>> ba2c07ca9e29ccc3d13619514455465f27186e43
