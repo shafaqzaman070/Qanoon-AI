@@ -1,0 +1,21 @@
+Local validation of the Vercel add-on, merged into the exact previous Gemini+Grok project:
+- The Vercel build command created public/index.html (87,154,841 bytes).
+- Generated website JavaScript parsed successfully; demo access-code field and request header present; local Qwen removed from hosted selector.
+- Real embedded index loaded by the Node retrieval worker. The test retrieved Pakistan Penal Code section 379 in both provider paths and all three language modes.
+- Mocked provider responses passed the citation and language checks. Wrong access code and foreign-origin request were rejected before paid API calls; out-of-scope and invented citation tests passed.
+- No actual API credentials, billable requests, hosted Vercel deployment, or browser visual testing. The add-on is not a guarantee of platform success or legal accuracy.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> qanoon-ai-vercel@1.0.0 test
+> node --test vercel-tests/*.test.mjs
+
+✔ same real index retrieves section 379; both cloud providers and all languages with mocked responses (3182.476523ms)
+✔ hosted status, authentication, out-of-scope and citation failures (165.745435ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3826.413666

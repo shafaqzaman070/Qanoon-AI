@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node deploy-vercel.cjs",
+  "outputDirectory": "public",
+  "functions": {
+    "api/explain.mjs": {
+      "maxDuration": 300,
+      "includeFiles": "{Qanoon_AI_Multilingual.html,vercel-lib/prompts.json}",
+      "excludeFiles": "{data/**,notebook/**,research/**,tests/**,vercel-tests/**,public/**,*.zip}"
+    }
+  },
+  "headers": [
+    {"source": "/api/(.*)", "headers": [{"key": "Cache-Control", "value": "no-store"}, {"key": "X-Content-Type-Options", "value": "nosniff"}]},
+    {"source": "/(.*)", "headers": [{"key": "Referrer-Policy", "value": "no-referrer"}]}
+  ]
+}

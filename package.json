@@ -1,0 +1,7 @@
+{
+  "name": "qanoon-ai-vercel",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {"node": "24.x"},
+  "scripts": {"build": "node deploy-vercel.cjs", "test": "node --test vercel-tests/*.test.mjs"}
+}

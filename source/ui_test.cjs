@@ -18,5 +18,20 @@ run("selectedLaw=laws[0];fetchLaw()");await pending.shift();assert(elems.get('la
 run("setLanguage('ur')");assert.equal(doc.documentElement.attrs.dir,'rtl');assert(walk(elems.get('lawSections')).includes('اصل قانونی نام'));
 assert(walk(elems.get('chart')).includes('91.25%'));
 run("searchNow('بریانی کیسے بناتے ہیں')");await pending.shift();assert(walk(elems.get('results')).includes('اردو لغت'));
+let calls=[];ctx.fetch=async (url,opts)=>{
+  assert.equal(url,'/api/explain');
+  let body=JSON.parse(opts.body);calls.push(body);
+  let answer=body.language==='ur'?'اس دفعہ میں قانونی معلومات موجود ہیں۔':'Is dafa mein qanooni maloomat hain.';
+  return {ok:true,json:async()=>({provider:body.provider,language:body.language,status:'answered',answer:answer+' [S1]',sources:[{rank:'S1',title:'Example Act (mock)',section:'1',text:'Mock evidence, not a legal claim.',url:'https://example.org'}]})};
+};
+run("serverConnected=true;providers={gemini:{configured:true,available:true},grok:{configured:true,available:true}};$('provider').value='gemini';updateProvider()");
+run("setLanguage('roman');searchNow('ajrki nokri se mutaliq qanoni haqooq?')");await pending.shift();await new Promise(resolve=>setImmediate(resolve));
+assert.equal(calls.length,1);assert.equal(calls[0].query,'ajrki nokri se mutaliq qanoni haqooq?');assert.equal(calls[0].provider,'gemini');assert.equal(calls[0].language,'roman');
+assert(walk(elems.get('results')).includes('Is dafa mein qanooni maloomat hain. [S1]'));assert(walk(elems.get('results')).includes('Example Act (mock)'));
+run("setLanguage('ur')");assert.equal(calls.length,1);assert(!walk(elems.get('results')).includes('Is dafa mein qanooni maloomat hain. [S1]'));
+run("$('provider').value='grok';$('provider').onchange();searchNow('غیر مانوس قانونی سوال')");await pending.shift();await new Promise(resolve=>setImmediate(resolve));
+assert.equal(calls.length,2);assert.equal(calls[1].provider,'grok');assert.equal(calls[1].query,'غیر مانوس قانونی سوال');assert(walk(elems.get('results')).includes('اس دفعہ میں قانونی معلومات موجود ہیں۔ [S1]'));
+run("$('provider').value='offline';$('provider').onchange();searchNow('theft punishment')");await pending.shift();assert.equal(calls.length,2);
+console.log('PASS cloud GUI: automatic request on search only, original query retained, provider selection, language switching without duplicate billing, cited evidence, offline mode');
 console.log('PASS multilingual GUI simulated DOM: static labels, language switching on current result, right-to-left, Urdu search, source details, law library, chart, fallback');
 })().catch(e=>{console.error(e);process.exitCode=1});

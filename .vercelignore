@@ -1,0 +1,14 @@
+.env
+.env.*
+.venv/
+venv/
+.qanoon_cache/
+__pycache__/
+node_modules/
+public/
+notebook/
+research/
+data/
+tests/
+vercel-tests/
+*.zip

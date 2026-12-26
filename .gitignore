@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.env.tmp
+.qanoon_cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+source/*.gz
+public/
+.vercel/
+node_modules/

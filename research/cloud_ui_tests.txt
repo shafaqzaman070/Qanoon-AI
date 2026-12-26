@@ -1,0 +1,2 @@
+PASS cloud GUI: automatic request on search only, original query retained, provider selection, language switching without duplicate billing, cited evidence, offline mode
+PASS multilingual GUI simulated DOM: static labels, language switching on current result, right-to-left, Urdu search, source details, law library, chart, fallback
