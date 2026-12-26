@@ -12,3 +12,4 @@ Open Qanoon_AI_Multilingual.html directly in a current desktop Chrome or Edge br
 - Original byte-identical dataset ZIP, original Kaggle notebook, source frontend, Python backend, test scripts and original research outputs included.
 
 To share, send the single HTML file. To change the project, use the complete ZIP. Advanced developer tests: run py source/extract_data.py; node source/test_multilingual.cjs; node source/ui_test.cjs; node source/test_worker.cjs; node source/benchmark.cjs. To rebuild after changing the frontend, extract payloads first and run py source/build.py. Browser functional smoke uses a simulated DOM; actual visual browser/Windows testing unavailable in this environment.
+Qanoon AI
