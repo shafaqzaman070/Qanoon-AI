@@ -67,3 +67,4 @@ Run from this folder:
 See TEST_RESULTS.md. Windows execution and real cloud model inference have not been tested here.
 
 API documentation: https://aistudio.google.com/docs/text-generation ; https://docs.grok.com/developers/model-capabilities/text/generate-text .
+Qanoon AI
